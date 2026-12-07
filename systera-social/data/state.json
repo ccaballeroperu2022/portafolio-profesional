@@ -1488,6 +1488,14 @@
       "groups_prepared": 0,
       "outcomes": [],
       "revenue": "NO VERIFICADO (no hay lectura autorizada de ingresos)"
+    },
+    "2026-12-07-1": {
+      "at": "2026-12-07T12:02:07.533043-05:00",
+      "prepared_posts": 4,
+      "prepared_short_scripts": 2,
+      "groups_prepared": 0,
+      "outcomes": [],
+      "revenue": "NO VERIFICADO (no hay lectura autorizada de ingresos)"
     }
   }
 }
