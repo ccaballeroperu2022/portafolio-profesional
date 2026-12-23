@@ -1728,6 +1728,14 @@
       "groups_prepared": 0,
       "outcomes": [],
       "revenue": "NO VERIFICADO (no hay lectura autorizada de ingresos)"
+    },
+    "2026-12-23-0": {
+      "at": "2026-12-23T07:18:46.140313-05:00",
+      "prepared_posts": 4,
+      "prepared_short_scripts": 2,
+      "groups_prepared": 0,
+      "outcomes": [],
+      "revenue": "NO VERIFICADO (no hay lectura autorizada de ingresos)"
     }
   }
 }
